@@ -1,0 +1,5 @@
+2026-08-05 20:46:30,978 | INFO | Logger initialized successfully.
+2026-08-05 20:46:30,979 | WARNING | Sample warning.
+2026-08-05 20:46:30,979 | ERROR | Sample error.
+2026-08-05 20:46:30,980 | CRITICAL | Sample critical message.
+2026-08-05 21:35:19,179 | INFO | Application Started
